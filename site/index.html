@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legacy Journal v0.1.0 — Personal Legacy &amp; Memory Vault | Architecture &amp; Case Study</title>
+    <meta
+      name="description"
+      content="Public product and engineering showcase for Legacy Journal v0.1.0 — capturing daily videos, voice notes, and photos for future generations with zero-cost media storage, Duolingo-style streaks, and a 2-layer Dead Man's Switch."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Legacy<span class="brand-neon">Journal</span></span>
+          <span class="version-tag">v0.1.0</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Section links">
+          <a href="#features" class="nav-link" data-i18n="navFeatures">Features</a>
+          <a href="#architecture" class="nav-link" data-i18n="navArch">Architecture</a>
+          <a href="#roadmap" class="nav-link" data-i18n="navRoadmap">Roadmap</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switch">
+            <button type="button" id="lang-en" class="active" data-lang="en">EN</button>
+            <button type="button" id="lang-pt" data-lang="pt">PT-BR</button>
+          </div>
+          <a
+            href="https://github.com/murillodejesus/legacy-journal-showcase"
+            target="_blank"
+            rel="noreferrer"
+            class="nav-link"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="eyebrow">
+              VERSION 0.1.0 • PERSONAL MEMORY VAULT • ANDROID APK + VERCEL + SUPABASE
+            </p>
+            <h1 data-i18n="heroTitle">
+              A personal time capsule engineered for future generations
+            </h1>
+            <p class="lead" data-i18n="heroLead">
+              Legacy Journal turns daily voice notes, videos, photos, and reflections into an organized family timeline — combining zero-cost media storage (YouTube Unlisted + Google Drive), Duolingo-style habit reminders, and a 2-layer Dead Man's Switch.
+            </p>
+
+            <div class="hero-metrics">
+              <div class="metric">
+                <span class="metric-val">v0.1.0</span>
+                <span class="metric-lbl" data-i18n="m1">Next.js Portal + Supabase RLS + Cron Heartbeat</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">$0/mo</span>
+                <span class="metric-lbl" data-i18n="m2">YouTube Unlisted + Google Drive + Vercel Hobby</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">2-Layer</span>
+                <span class="metric-lbl" data-i18n="m3">Google Activity Check + Journal Fallback + IAM</span>
+              </div>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#architecture" class="btn btn-primary" data-i18n="inspectArch">
+                Explore Architecture
+              </a>
+              <a href="#roadmap" class="btn btn-ghost" data-i18n="viewRoadmap">
+                View Roadmap
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <div class="card-badge" data-i18n="previewBadge">LIVE CONCEPT • v0.1.0</div>
+            <h2 data-i18n="cardTitle">How the Legacy Flow Works</h2>
+            <ol class="flow-list">
+              <li data-i18n="step1"><strong>Capture on Mobile:</strong> Record audio, video, or text from Android (.apk with OTA updates).</li>
+              <li data-i18n="step2"><strong>Zero-Cost Media:</strong> Videos upload as YouTube Unlisted; photos &amp; audio sync to Google Drive.</li>
+              <li data-i18n="step3"><strong>Duolingo Habit:</strong> 3x/week reminders &amp; streak counter keep memories flowing.</li>
+              <li data-i18n="step4"><strong>2-Layer Life Check:</strong> Cron checks Google activity + Journal heartbeat automatically.</li>
+              <li data-i18n="step5"><strong>Legacy Unlock:</strong> After 90 days of no response, family receives read-only portal access.</li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="featTitle">Core Engineering Pillars</h2>
+          <p class="section-sub" data-i18n="featSub">
+            Built to stay maintainable for decades at $0/month without vendor lock-in.
+          </p>
+
+          <div class="cards-grid">
+            <article class="feature-card">
+              <h3 data-i18n="f1Title">📱 Native Android Capture + OTA</h3>
+              <p data-i18n="f1Body">
+                Planned Expo .apk enables background video uploads, Android Share Sheet integration, and instant cloud updates via Expo Updates without reinstalling APKs.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3 data-i18n="f2Title">🎬 YouTube Unlisted + Drive</h3>
+              <p data-i18n="f2Body">
+                Avoids expensive cloud storage bills: videos stream smoothly inside the Family Portal via YouTube Unlisted while photos and audio live in Google Drive.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3 data-i18n="f3Title">🔥 Duolingo-Style Streaks</h3>
+              <p data-i18n="f3Body">
+                Dynamic reminder schedules stored in Supabase nudge you 3x/week so you capture real everyday moments before they are forgotten.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3 data-i18n="f4Title">💓 2-Layer Dead Man's Switch</h3>
+              <p data-i18n="f4Body">
+                Checks Google account activity first and Journal heartbeat second, escalating warnings at 30 days before unlocking read-only family access at 90 days.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="architecture" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title" data-i18n="archTitle">Interactive Stack Explorer</h2>
+          <p class="section-sub" data-i18n="archSub">
+            Click any layer to inspect how Legacy Journal separates capture, storage, and legacy delivery.
+          </p>
+
+          <div class="arch-explorer">
+            <div class="arch-tabs" role="tablist">
+              <button type="button" class="arch-tab active" data-layer="web" data-i18n="tabWeb">Web Portal &amp; Cron</button>
+              <button type="button" class="arch-tab" data-layer="db" data-i18n="tabDb">Supabase + RLS</button>
+              <button type="button" class="arch-tab" data-layer="media" data-i18n="tabMedia">YouTube &amp; Drive</button>
+              <button type="button" class="arch-tab" data-layer="mobile" data-i18n="tabMobile">Android APK + OTA</button>
+            </div>
+            <div id="arch-panel" class="arch-panel"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roadmap" class="section">
+        <div class="container">
+          <h2 class="section-title" data-i18n="roadTitle">Release Roadmap</h2>
+          <div class="roadmap-list">
+            <div class="road-item done">
+              <span class="road-ver">v0.1.0</span>
+              <span data-i18n="rm1">Next.js Web Portal skeleton, Supabase RLS schema, Cron Heartbeat &amp; Bilingual Showcase.</span>
+            </div>
+            <div class="road-item">
+              <span class="road-ver">v0.2.0</span>
+              <span data-i18n="rm2">Supabase Auth + real timeline CRUD + Google OAuth (YouTube Unlisted &amp; Drive uploads).</span>
+            </div>
+            <div class="road-item">
+              <span class="road-ver">v0.3.0</span>
+              <span data-i18n="rm3">Android .apk with Expo + OTA Updates, background uploads &amp; Duolingo local notifications.</span>
+            </div>
+            <div class="road-item">
+              <span class="road-ver">v0.4.0</span>
+              <span data-i18n="rm4">Read-only Family Legacy Portal &amp; automated legacy email dispatch.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Legacy Journal v0.1.0 • Murillo de Jesus</span>
+        <a href="https://github.com/murillodejesus" target="_blank" rel="noreferrer">GitHub Profile</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
