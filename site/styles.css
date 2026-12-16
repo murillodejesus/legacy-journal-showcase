@@ -1,15 +1,16 @@
 :root {
-  --bg: #050911;
-  --surface: #0b1322;
-  --surface-2: #121d31;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(0, 245, 155, 0.28);
-  --text: #eef4f8;
-  --text-muted: #94a3b8;
-  --accent: #10b981;
-  --accent-bright: #00f59b;
-  --accent-soft: rgba(0, 245, 155, 0.12);
+  --bg: #F5EFE4;
+  --surface: #FFFDF8;
+  --surface-2: #FAF6EE;
+  --border: #E2D8C5;
+  --border-strong: rgba(74, 103, 65, 0.35);
+  --text: #2B2520;
+  --text-muted: #6E6256;
+  --accent: #4A6741;
+  --accent-bright: #4A6741;
+  --accent-soft: rgba(74, 103, 65, 0.12);
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Lora", Georgia, Cambria, serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
@@ -18,7 +19,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   background: var(--bg);
-  background-image: radial-gradient(640px 380px at 80% 0%, rgba(0, 245, 155, 0.1), transparent 70%);
+  background-image: radial-gradient(640px 380px at 80% 0%, rgba(158, 90, 71, 0.08), transparent 70%);
   color: var(--text);
   font-family: var(--font-sans);
   font-size: 15px;
@@ -29,7 +30,7 @@ body {
 
 .site-header {
   position: sticky; top: 0; z-index: 20;
-  background: rgba(5, 9, 17, 0.88);
+  background: rgba(245, 239, 228, 0.92);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }

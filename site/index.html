@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Legacy Journal v0.1.0 — Personal Legacy &amp; Memory Vault | Architecture &amp; Case Study</title>
+    <title>Legacy Journal v0.2.0 — Personal Legacy &amp; Memory Vault | Architecture &amp; Case Study</title>
     <meta
       name="description"
       content="Public product and engineering showcase for Legacy Journal v0.1.0 — capturing daily videos, voice notes, and photos for future generations with zero-cost media storage, Duolingo-style streaks, and a 2-layer Dead Man's Switch."
@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -20,9 +20,14 @@
     <header class="site-header">
       <div class="container header-inner">
         <a href="#" class="brand">
-          <span class="brand-dot" aria-hidden="true"></span>
+          <svg width="28" height="28" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="48" height="48" rx="12" fill="#4A6741" />
+            <path d="M11 15.5C11 14.1193 12.1193 13 13.5 13H22.5C23.3284 13 24 13.6716 24 14.5V34.5C24 33.6716 23.3284 33 22.5 33H13.5C12.1193 33 11 31.8807 11 30.5V15.5Z" fill="#FFFDF8" />
+            <path d="M37 15.5C37 14.1193 35.8807 13 34.5 13H25.5C24.6716 13 24 13.6716 24 14.5V34.5C24 33.6716 24.6716 33 25.5 33H34.5C35.8807 33 37 31.8807 37 30.5V15.5Z" fill="#F5EFE4" />
+            <path d="M29 13H33V27L31 25L29 27V13Z" fill="#9E5A47" />
+          </svg>
           <span>Legacy<span class="brand-neon">Journal</span></span>
-          <span class="version-tag">v0.1.0</span>
+          <span class="version-tag">v0.2.0</span>
         </a>
 
         <nav class="header-nav" aria-label="Section links">
@@ -64,8 +69,8 @@
 
             <div class="hero-metrics">
               <div class="metric">
-                <span class="metric-val">v0.1.0</span>
-                <span class="metric-lbl" data-i18n="m1">Next.js Portal + Supabase RLS + Cron Heartbeat</span>
+                <span class="metric-val">v0.2.0</span>
+                <span class="metric-lbl" data-i18n="m1">Next.js PWA + Firebase Spark + Family Portal</span>
               </div>
               <div class="metric">
                 <span class="metric-val">$0/mo</span>
@@ -78,8 +83,14 @@
             </div>
 
             <div class="hero-cta">
-              <a href="#architecture" class="btn btn-primary" data-i18n="inspectArch">
-                Explore Architecture
+              <a
+                href="https://legacy-journal-five.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+                class="btn btn-primary"
+                data-i18n="openApp"
+              >
+                Open Live PWA
               </a>
               <a href="#roadmap" class="btn btn-ghost" data-i18n="viewRoadmap">
                 View Roadmap
